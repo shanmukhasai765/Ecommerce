@@ -1,0 +1,397 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: system-ui, -apple-system, sans-serif;
+    background: #f8f9fa;
+}
+
+a {
+    text-decoration: none;
+    color: black;
+    font-size: 1.1rem;
+}
+
+a:hover {
+    color: orange;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 1.5rem;
+    background-color: rgba(0, 0, 0, 0.37);
+    position: relative;
+    z-index: 100;
+}
+
+.navtext {
+    list-style: none;
+    display: flex;
+    gap: 2rem;
+}
+
+.searchbar {
+    font-size: 1.4rem;
+    color: black;
+    cursor: pointer;
+}
+
+.searchbar:hover {
+    color: white;
+}
+
+.menubar {
+    display: none;         
+    background: none;
+    border: none;
+    font-size: 1.8rem;
+    color: black;
+    cursor: pointer;
+}
+
+.menuin {
+    position: fixed;
+    top: 0;
+    right: 0;
+    width: 280px;
+    height: 100%;
+    background: #222;
+    color: white;
+    transform: translateX(100%); 
+    transition: transform 0.35s ease;
+    z-index: 99;
+    padding-top: 70px;
+}
+
+.menuin.active {
+    transform: translateX(0);    
+}
+
+.text {
+    list-style: none;
+}
+
+.text li a {
+    display: block;
+    padding: 1rem 1.5rem;
+    color: white;
+    font-size: 1.1rem;
+}
+
+.text li a:hover {
+    background: rgba(255, 255, 255, 0.1);
+}
+
+.sec1 {
+    display: flex;
+    align-items: center;
+    gap: 3rem;
+    padding: 4rem 2rem;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.image1 {
+    max-width: 500px;
+    height: auto;
+    object-fit: cover;
+    background-color: none;
+}
+
+.h {
+    font-size: 5rem;
+    font-weight: bold;
+    margin: 0;
+    line-height: 0.9;
+}
+
+.s {
+    font-size: 5rem;
+    color: orange;
+    font-weight: bold;
+    margin: 0;
+    line-height: 0.9;
+}
+
+.secp {
+    font-size: 1.25rem;
+    font-family: 'Courier New', Courier, monospace;
+    max-width: 500px;
+    line-height: 1.5;
+}
+
+.btns {
+    display: flex;
+    gap: 1rem;
+    margin-top: 2rem;
+}
+
+.but,
+.but1 {
+    width: 160px;
+    height: 48px;
+    font-size: 1.1rem;
+    font-weight: 500;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.but {
+    background-color: #ebc30a;
+    color: white;
+}
+
+.but1 {
+    background-color: black;
+    color: white;
+}
+.but1:hover{
+    color: #f8f9fa;
+    background-color: #ebc30a;
+}
+.sec2{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+.cartext{
+    font-size: 70px;
+}
+.sec3{
+     display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+.container1{
+    width: 100%;
+    /* max-width: 1200px; */
+    height: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+    margin-left: 20px;
+    flex-wrap: wrap;
+
+}
+.card{
+    width: 200px;
+    border: 2px dotted black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    background:white;
+    overflow: hidden;
+  
+
+}
+.card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.12);
+}
+.cardbtn1{
+ width: 150px;
+ height: 50px;
+ margin-bottom: 20px;
+ color: #f8f9fa;
+ background-color: black;
+  
+}
+.cardbtn1:hover{
+    background-color: #ebc30a;
+}
+.cardimg1{
+    width: 120px;
+    height: 120px;
+}
+.carpara{
+    text-align: center;
+}
+
+.sec4{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    width: 100%;
+    height: auto;
+    background: #f1eeee;
+}
+.contactsection{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+.myform{
+    display: flex;
+    flex-direction: column;
+    width: 700px;
+    gap: 10px;
+    /* height: 300px; */
+}
+.myform input{
+    height: 50px;
+}
+.contactform{
+    display: flex;
+    gap: 50px;
+    justify-content: center;
+    align-items: center;
+}
+.submitbtn{
+     width: 160px;
+    height: 48px;
+    font-size: 1.1rem;
+    font-weight: 500;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    background-color: rgb(10, 10, 9);
+    color: #f1eeee;
+    align-items: center;
+}
+.footerimg{
+    width: 15px;
+    height: 15px;
+}
+.lastSec{
+    display: flex;
+    height: 400px;
+    justify-content: space-between;
+    background-color: black;
+    align-items: center;
+}
+.adresstext{
+    color: #f8f9fa;
+}
+/* ================= MOBILE RESPONSIVE ================= */
+
+@media screen and (max-width: 768px) {
+
+    .navbar {
+        padding: 1rem;
+    }
+
+    .navtext {
+        display: none;              
+    }
+
+    .searchbar {
+        display: none;              
+    }
+
+    .menubar {
+        display: block;             
+    }
+
+    .sec1 {
+        flex-direction: column;
+        text-align: center;
+        padding: 2rem 1rem;
+    }
+
+    .image1 {
+        width: 100%;
+        max-width: 400px;
+    }
+
+    .h,
+    .s {
+        font-size: 3.2rem;
+    }
+
+    .secp {
+        font-size: 1.1rem;
+        padding: 0 1rem;
+    }
+
+    .btns {
+        flex-direction: row;
+        gap: 0.8rem;
+    }
+
+    .but,
+    .but1 {
+        width: 100%;
+        max-width: 320px;
+    }
+    
+    .but1 :hover{
+         background-color: #ebc30a;
+    }
+    .contactform{
+        display: flex;
+        flex-direction: column;
+        width: 50%;
+        /* left: 0px; */
+    }
+    .contactsection{
+        /* width: 50%; */
+    }
+    .myform{
+        width: 400px;
+    }
+    .lastSec{
+        display: flex;
+        flex-direction: column;
+        /* justify-content: center; */
+        gap: 30px;
+        align-items: center;
+        height: auto;
+    }
+    
+}
+
+.menuin.active ~ * {
+    pointer-events: none;  
+}
+@media screen and (max-width: 1000px) {
+    .container1 {
+        gap: 20px;
+        padding: 0 12px;
+        flex-direction: column;
+    }
+
+    .card {
+        max-width: 320px;        
+    }
+
+    .cardimg1 {
+        width: 120px;
+        height: 120px;
+    }
+
+    .cartext {
+        font-size: clamp(2.4rem, 7vw, 3.2rem);
+    }
+    .sec4{
+        overflow: hidden;
+      
+    }
+}
+/* 
+@media (max-width: 380px) {
+    .cartext {
+        font-size: 2.1rem;
+    }
+
+    .cardimg1 {
+        width: 90px;
+        height: 90px;
+    }
+
+    .card-price {
+        font-size: 1.7rem;
+    }
+} */
